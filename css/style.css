@@ -1,0 +1,315 @@
+:root {
+  --normal-black: #000;
+  --normal-white: #FFF;
+  --roman-red: #CD0000;
+  --scottish-blue: #0065bd;
+  --scottish-purple: #871F78;
+  --scottish-water: #004b84;
+  --scottish-loch: #6693b5;
+  --scottish-glen: #99b7ce;
+  --scottish-sky:#ccdbe6;
+  --eleganBlue: #427ed1;
+  --lighter-blue: #4c8be0;
+  --darker-yellow: #ffaf00;
+  --coral-red: #FF7F50;
+  --emerald-green: #00C957;
+  --slate-blue: #7171C6;
+  --medium-purple: #8968CD;
+  --midnight-blue: #191970;
+  --aqua: #00FFFF;
+  --ruby-red: #e0115f;
+  --scarlet-red: #ff2400;
+  --JavaScript-yellow: #F5D733;
+  --elegantGrey: #3e3e3e;
+  --lightGrey: #4d4d4f;
+  --navy-blue: rgb(0, 22, 51);
+  --lime-green: rgb(166, 207, 66);
+  --midnight-blue: #191970;
+  --forest-green: #228B22;
+  --whole-foods-green: #00674b;
+  --recycling-green: #009900;
+  --pine-green: #01796F;
+  --cognac-brown: #834333;
+  --pine-gold: #dab970;
+  --linen-white: #E9DCC9;
+  --olive-green: #808000;
+  --dark-green: #006400;
+  --pizza-red: #D62828;
+  --pizza-yellow: #F7C531;
+  --pizza-green: #3A5A40;
+  --pizza-beige: #F4E1C1;
+  --pizza-dark: #2E2E2E;
+  --elegant-black: #181818;
+  --smart-grey: #eeeae7;
+  --smart-white: #eeeeec;
+  --wolf-orange: #e06c19;
+  --sword-red: #ff0036;
+  --footer-grey: #595959;
+  --tricsy-grey:#595959;
+  --tricsy-gold: #e6c300;
+  --tricsy-navy: #133854;
+  --tricsy-alabaster: #EDEADE;
+  --tricsy-new-century-gold: #866D4B;
+}
+
+/* DEFAULT CLASSES */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  list-style: none;
+  color: inherit;
+}
+
+li {
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  font-family: "Host Grotesk", sans-serif;
+  font-style: normal;
+  background-color: var(--normal-black);
+  color: var(--normal-white);
+  position: relative;
+}
+
+/* ALL PURPOSE CLASSES */
+
+.flex {
+  display: flex;
+}
+
+.flex-direction-column {
+  flex-direction: column;
+}
+
+.justify-space-around {
+  justify-content: space-around;
+}
+
+.justify-space-between {
+  justify-content: space-between;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.hide {
+  display: none;
+}
+
+.blur {
+  filter: blur(8px);
+}
+
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+
+/* ALL CSS HERE */
+header h1 {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 999;
+  font-size: 5em;
+}
+
+main .container {
+  width: 100%;
+  height:100vh;
+  overflow: hidden;
+  background: #111;
+}
+
+main .container .box {
+  position: relative;
+  width: 24px;
+  height: 24px;
+  background: #111;
+  float: left;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+main .container .box:before {
+  content:'';
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  right: 6px;
+  bottom: 6px;
+  background: #1d1d1d;
+  box-shadow: 0 1px 4px #000;
+  transition: 2s ease-in-out;
+}
+
+main .container .box:hover:before {
+  transition: 0s ease-in-out;
+}
+
+/* 	Filters the selected .box elements to only those that are 
+the 1st, 10th, 19th, 28th, ... (i.e., every 9th element starting 
+from the first) child among their siblings. */
+main .container .box:nth-child(9n+1):hover:before {
+  background: #f00;
+  box-shadow: 
+  0 0 3px #f00, 
+  0 0 10px #f00;
+}
+
+main .container .box:nth-child(9n+2):hover:before {
+  background: #0f0;
+  box-shadow: 
+  0 0 3px #0f0, 
+  0 0 10px #0f0;
+}
+
+main .container .box:nth-child(9n+3):hover:before {
+  background: #00f;
+  box-shadow: 
+  0 0 3px #00f, 
+  0 0 10px #00f;
+}
+
+main .container .box:nth-child(9n+4):hover:before {
+  background: #ff0;
+  box-shadow: 
+  0 0 3px #ff0, 
+  0 0 10px #ff0;
+}
+
+main .container .box:nth-child(9n+5):hover:before {
+  background: #0ff;
+  box-shadow: 
+  0 0 3px #0ff, 
+  0 0 10px #0ff;
+}
+
+main .container .box:nth-child(9n+6):hover:before {
+  background: #f0f;
+  box-shadow: 
+  0 0 3px #f0f, 
+  0 0 10px #f0f;
+}
+
+main .container .box:nth-child(9n+7):hover:before {
+  background: #e91e63;
+  box-shadow: 
+  0 0 3px #e91e63, 
+  0 0 10px #e91e63;
+}
+
+main .container .box:nth-child(9n+8):hover:before {
+  background: #00ffad;
+  box-shadow: 
+  0 0 3px #00ffad, 
+  0 0 10px #00ffad;
+}
+
+main .container .box:nth-child(9n+9):hover:before {
+  background: #f45103;
+  box-shadow: 
+  0 0 3px #f45103, 
+  0 0 10px #f45103;
+}
+
+footer {
+  position: relative;
+}
+
+footer input#nameInput {
+  position: absolute;
+  bottom:0;
+  left:40%;
+  transform: translate(-0, -40%);
+  width: 14em;
+  height: 3em;
+  background-color: var(--roman-red);
+  color: var(--normal-white);
+  border: none;
+  border-radius: 5px;
+  padding: 10px;
+  font-weight: bold;
+  outline:none;
+}
+
+footer input#nameInput:hover {
+  outline:none;
+}
+
+footer input#submit {
+  position: absolute;
+  bottom:0;
+  left:50%;
+  transform: translate(-0, -50%);
+  width: 10em;
+  height: 2em;
+  background-color: var(--scottish-blue);
+  color: var(--normal-white);
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+
+
+
+/* MEDIUM - MEDIA QUERY START */
+/* MEDIUM - MEDIA QUERY START */
+/* MEDIUM - MEDIA QUERY START */
+/* MEDIUM - MEDIA QUERY START */
+/* MEDIUM - MEDIA QUERY START */
+
+@media screen and (max-width: 1316px) and (max-width: 1023px) {
+  
+}
+
+/* MEDIUM - MEDIA QUERY END */
+/* MEDIUM - MEDIA QUERY END */
+/* MEDIUM - MEDIA QUERY END */
+/* MEDIUM - MEDIA QUERY END */
+/* MEDIUM - MEDIA QUERY END */
+
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+
+/* SMALL - MEDIA QUERY START */
+/* SMALL - MEDIA QUERY START */
+/* SMALL - MEDIA QUERY START */
+/* SMALL - MEDIA QUERY START */
+/* SMALL - MEDIA QUERY START */
+
+@media screen and (max-width: 1024px) and (orientation: portrait) {
+  
+}
+
+/* SMALL - MEDIA QUERY START */
+/* SMALL - MEDIA QUERY START */
+/* SMALL - MEDIA QUERY START */
+/* SMALL - MEDIA QUERY START */
+/* SMALL - MEDIA QUERY START */
